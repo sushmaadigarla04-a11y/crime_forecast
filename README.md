@@ -5,6 +5,8 @@ A full, reproducible implementation of the framework in
 Incident Patterns Using Geospatial Analytics and Ensemble Learning"*, built on the Chicago
 crime dataset.
 
+**Live app:** [Crime Forecaster](https://crimeforecast-bnqdjcegctjb9nccvtchn8.streamlit.app/)
+
 1. **k-Shape clustering** groups Chicago police beats by the *shape* of their daily crime series.
 2. **Specialist LightGBM models** are trained for each cluster: 6 for the overall total and 6 x 10
    for the top crime types, 66 in all.
