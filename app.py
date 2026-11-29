@@ -7,7 +7,9 @@ Requires the artefacts produced by `python scripts/run_pipeline.py`.
 from __future__ import annotations
 
 import json
+import sys
 from datetime import timedelta
+from pathlib import Path
 
 import joblib
 import numpy as np
@@ -15,6 +17,10 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
+
+ROOT = Path(__file__).resolve().parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
 
 import config
 from src import explain as xp
